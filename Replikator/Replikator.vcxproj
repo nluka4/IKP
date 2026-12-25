@@ -49,6 +49,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="NitProcesi.cpp" />
+    <ClCompile Include="NitSlanje.cpp" />
     <ClCompile Include="Red.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
