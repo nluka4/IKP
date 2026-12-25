@@ -9,6 +9,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Replikator", "Replikator\Re
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ProcesZaCuvanje", "ProcesZaCuvanje\ProcesZaCuvanje.vcxproj", "{89D7D451-9339-557D-AC98-3CD59C94B965}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Klijent", "Klijent\Klijent.vcxproj", "{35A5E5ED-6308-51C8-82D3-7808067339F4}"
+EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Testovi", "Testovi\Testovi.vcxproj", "{3D8AF661-7533-514B-9F40-4EAD8E078134}"
 EndProject
 Global
@@ -29,6 +31,10 @@ Global
 		{89D7D451-9339-557D-AC98-3CD59C94B965}.Debug|x64.Build.0 = Debug|x64
 		{89D7D451-9339-557D-AC98-3CD59C94B965}.Release|x64.ActiveCfg = Release|x64
 		{89D7D451-9339-557D-AC98-3CD59C94B965}.Release|x64.Build.0 = Release|x64
+		{35A5E5ED-6308-51C8-82D3-7808067339F4}.Debug|x64.ActiveCfg = Debug|x64
+		{35A5E5ED-6308-51C8-82D3-7808067339F4}.Debug|x64.Build.0 = Debug|x64
+		{35A5E5ED-6308-51C8-82D3-7808067339F4}.Release|x64.ActiveCfg = Release|x64
+		{35A5E5ED-6308-51C8-82D3-7808067339F4}.Release|x64.Build.0 = Release|x64
 		{3D8AF661-7533-514B-9F40-4EAD8E078134}.Debug|x64.ActiveCfg = Debug|x64
 		{3D8AF661-7533-514B-9F40-4EAD8E078134}.Debug|x64.Build.0 = Debug|x64
 		{3D8AF661-7533-514B-9F40-4EAD8E078134}.Release|x64.ActiveCfg = Release|x64
