@@ -45,11 +45,13 @@
     <ClInclude Include="KruzniBafer.h" />
     <ClInclude Include="Mreza.h" />
     <ClInclude Include="Protokol.h" />
+    <ClInclude Include="ThreadPool.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="HashMapa.cpp" />
     <ClCompile Include="KruzniBafer.cpp" />
     <ClCompile Include="Mreza.cpp" />
+    <ClCompile Include="ThreadPool.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
