@@ -41,10 +41,12 @@
     </ClCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="KruzniBafer.h" />
     <ClInclude Include="Mreza.h" />
     <ClInclude Include="Protokol.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="KruzniBafer.cpp" />
     <ClCompile Include="Mreza.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
