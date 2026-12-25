@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Common", "Common\Common.vcxproj", "{A3FC382F-419D-554E-860C-AAB7032E2E9A}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Replikator", "Replikator\Replikator.vcxproj", "{3D350636-096D-50BC-9019-CD02FC62DDDE}"
+EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Testovi", "Testovi\Testovi.vcxproj", "{3D8AF661-7533-514B-9F40-4EAD8E078134}"
 EndProject
 Global
@@ -17,6 +19,10 @@ Global
 		{A3FC382F-419D-554E-860C-AAB7032E2E9A}.Debug|x64.Build.0 = Debug|x64
 		{A3FC382F-419D-554E-860C-AAB7032E2E9A}.Release|x64.ActiveCfg = Release|x64
 		{A3FC382F-419D-554E-860C-AAB7032E2E9A}.Release|x64.Build.0 = Release|x64
+		{3D350636-096D-50BC-9019-CD02FC62DDDE}.Debug|x64.ActiveCfg = Debug|x64
+		{3D350636-096D-50BC-9019-CD02FC62DDDE}.Debug|x64.Build.0 = Debug|x64
+		{3D350636-096D-50BC-9019-CD02FC62DDDE}.Release|x64.ActiveCfg = Release|x64
+		{3D350636-096D-50BC-9019-CD02FC62DDDE}.Release|x64.Build.0 = Release|x64
 		{3D8AF661-7533-514B-9F40-4EAD8E078134}.Debug|x64.ActiveCfg = Debug|x64
 		{3D8AF661-7533-514B-9F40-4EAD8E078134}.Debug|x64.Build.0 = Debug|x64
 		{3D8AF661-7533-514B-9F40-4EAD8E078134}.Release|x64.ActiveCfg = Release|x64
