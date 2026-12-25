@@ -48,6 +48,7 @@
     <ClInclude Include="Replikator.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Isporuka.cpp" />
     <ClCompile Include="NitPrijem.cpp" />
     <ClCompile Include="NitProcesi.cpp" />
     <ClCompile Include="NitSlanje.cpp" />
