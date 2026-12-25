@@ -48,6 +48,7 @@
     <ClInclude Include="Replikator.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Red.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
