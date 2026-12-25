@@ -51,6 +51,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="NitKlijenti.cpp" />
+    <ClCompile Include="NitReplikator.cpp" />
     <ClCompile Include="NizLogovanja.cpp" />
     <ClCompile Include="ReplikacijaApi.cpp" />
     <ClCompile Include="main.cpp" />
