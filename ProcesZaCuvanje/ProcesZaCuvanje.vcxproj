@@ -50,6 +50,7 @@
     <ClInclude Include="ReplikacijaApi.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="NitKlijenti.cpp" />
     <ClCompile Include="NizLogovanja.cpp" />
     <ClCompile Include="ReplikacijaApi.cpp" />
     <ClCompile Include="main.cpp" />
